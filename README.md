@@ -2,17 +2,43 @@
 
 把生图玩法存成下次能直接用的配方。先看样图选方向，再打开对应配方，换成自己的主题或照片。
 
-| 手绘知识插图 | 文章封面底图 |
-| --- | --- |
-| [![简笔小人把乱线团变成三个台阶](previews/handdrawn-explainer.webp)](references/handdrawn-explainer.md) | [![穿过深蓝色纸窗的橙红花朵，左侧留白](previews/editorial-cover.webp)](references/editorial-cover.md) |
-| [把抽象概念画成一个动作](references/handdrawn-explainer.md) · 文生图 | [给标题留出干净的版面](references/editorial-cover.md) · 文生图 |
+## 手绘与内容配图
 
-| 旅行明信片 | 移除背景路人 |
+| [手绘知识插图](references/handdrawn-explainer.md) | [文章封面底图](references/editorial-cover.md) |
 | --- | --- |
-| [![丝网印刷风海边小镇旅行明信片](previews/travel-postcard.webp)](references/travel-postcard.md) | [![清理背景游客后的海边观景台](previews/background-cleanup.webp)](references/background-cleanup.md) |
-| [保留地标，重画成复古印刷品](references/travel-postcard.md) · 图生图 | [只改干扰区域，保留照片构图](references/background-cleanup.md) · 图生图 |
+| [![手绘知识插图](previews/handdrawn-explainer.webp)](references/handdrawn-explainer.md) | [![文章封面底图](previews/editorial-cover.webp)](references/editorial-cover.md) |
 
-两个图生图案例使用[同一张生成的旅行原图](previews/coastal-town-input.webp)，可以对照地标、构图和编辑范围。
+| [三步流程信息图底图](references/visual-process.md) | [纸雕分层插画](references/paper-cut-scene.md) |
+| --- | --- |
+| [![三步流程信息图底图](previews/visual-process.webp)](references/visual-process.md) | [![纸雕分层插画](previews/paper-cut-scene.webp)](references/paper-cut-scene.md) |
+
+## 人像与贴纸
+
+| [人像换光](references/portrait-light.md) | [照片变陶土头像](references/clay-avatar.md) |
+| --- | --- |
+| [![人像换光](previews/portrait-light.webp)](references/portrait-light.md) | [![照片变陶土头像](previews/clay-avatar.webp)](references/clay-avatar.md) |
+
+[![宠物静态贴纸](previews/pet-stickers.webp)](references/pet-stickers.md)
+
+[宠物静态贴纸](references/pet-stickers.md)
+
+## 商品与创意场景
+
+| [商品主图](references/product-hero.md) | [饮品飞溅广告图](references/food-splash.md) |
+| --- | --- |
+| [![商品主图](previews/product-hero.webp)](references/product-hero.md) | [![饮品飞溅广告图](previews/food-splash.webp)](references/food-splash.md) |
+
+[![微缩书店](previews/miniature-room.webp)](references/miniature-room.md)
+
+[微缩书店](references/miniature-room.md)
+
+## 旅行照片
+
+| [旅行明信片](references/travel-postcard.md) | [移除背景路人](references/background-cleanup.md) |
+| --- | --- |
+| [![旅行明信片](previews/travel-postcard.webp)](references/travel-postcard.md) | [![移除背景路人](previews/background-cleanup.webp)](references/background-cleanup.md) |
+
+旅行编辑共用一张[生成的旅行原图](previews/coastal-town-input.webp)，可以对照地标、构图和编辑范围。
 
 ## 日常怎么用
 
