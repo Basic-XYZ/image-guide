@@ -1,0 +1,6 @@
+/.env
+/.env.*
+/config.local.json
+/output/
+/.local/
+.DS_Store
