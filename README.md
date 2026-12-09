@@ -2,6 +2,22 @@
 
 把生图玩法存成下次能直接用的配方。先看样图选方向，再打开对应配方，换成自己的主题或照片。
 
+## 精选案例
+
+上传自己的旅行照或头像，试试这两组图生图配方。
+
+### 把旅行照变成立体旅行书
+
+[![把旅行照变成立体旅行书的原图和成品对照，左原图右成品](previews/travel-pop-up-book-comparison.webp)](references/travel-pop-up-book.md)
+
+[查看配方](references/travel-pop-up-book.md) · [复制提示词](references/travel-pop-up-book.txt)
+
+### 把头像变成博物馆里的陶瓷展品
+
+[![把头像变成博物馆里的陶瓷展品的原图和成品对照，左原图右成品](previews/ceramic-museum-portrait-comparison.webp)](references/ceramic-museum-portrait.md)
+
+[查看配方](references/ceramic-museum-portrait.md) · [复制提示词](references/ceramic-museum-portrait.txt)
+
 ## 手绘与内容配图
 
 | [手绘知识插图](references/handdrawn-explainer.md) | [文章封面底图](references/editorial-cover.md) |
